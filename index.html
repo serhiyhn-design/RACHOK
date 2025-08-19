@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Будівельна компанія "Rachok"</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; color: #333; }
+    header { background: #1e3c72; color: white; padding: 20px 40px; position: sticky; top: 0; }
+    header h1 { margin: 0; font-size: 28px; }
+    nav { margin-top: 10px; }
+    nav a { color: white; margin-right: 20px; text-decoration: none; font-weight: bold; }
+    nav a:hover { text-decoration: underline; }
+
+    section { padding: 60px 40px; }
+    .hero { background: url('https://images.unsplash.com/photo-1581090126474-4c4f50b68d5f') no-repeat center/cover; color: white; text-align: center; padding: 100px 20px; }
+    .hero h2 { font-size: 40px; margin-bottom: 20px; }
+
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .card { background: #f4f4f4; padding: 20px; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); }
+
+    .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 10px; }
+    .gallery img { width: 100%; border-radius: 10px; }
+
+    footer { background: #1e3c72; color: white; text-align: center; padding: 20px; }
+    .contact { text-align: center; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Rachok</h1>
+    <nav>
+      <a href="#about">Про нас</a>
+      <a href="#services">Послуги</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Якісний ремонт будь-якої складності</h2>
+    <p>Ми створюємо комфортні простори для життя та бізнесу</p>
+  </section>
+
+  <section id="about">
+    <h2>Про нас</h2>
+    <p>Будівельна компанія <b>"Rachok"</b> працює понад 3 роки на ринку. Ми спеціалізуємось на ремонті квартир та комерційних об'єктів. Гарантуємо якість, надійність та сучасні рішення.</p>
+  </section>
+
+  <section id="services">
+    <h2>Наші послуги</h2>
+    <div class="services">
+      <div class="card"><h3>Ремонт квартир</h3><p>Від косметичного до капітального ремонту з гарантією.</p></div>
+      <div class="card"><h3>Комерційні об'єкти</h3><p>Ремонт офісів, магазинів, складів.</p></div>
+      <div class="card"><h3>Дизайн інтер'єру</h3><p>Створення сучасних та функціональних рішень.</p></div>
+    </div>
+  </section>
+
+  <section id="gallery">
+    <h2>Наші роботи</h2>
+    <div class="gallery">
+      <img src="https://images.unsplash.com/photo-1597007255559-ef6d3cf19f5d" alt="Ремонт кімнати">
+      <img src="https://images.unsplash.com/photo-1600573472591-ee6e3500f5e5" alt="Офіс">
+      <img src="https://images.unsplash.com/photo-1505691938895-1758d7feb511" alt="Кухня">
+    </div>
+  </section>
+
+  <section id="contacts" class="contact">
+    <h2>Контакти</h2>
+    <p>📍 Philadelphia, PA</p>
+    <p>📞 +1 267 516 1635</p>
+    <p>✉️ serhiyhnatkivskiy@gmail.com</p>
+  </section>
+
+  <footer>
+    <p>© 2025 Rachok. Усі права захищені.</p>
+  </footer>
+
+</body>
+</html>
